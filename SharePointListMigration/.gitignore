@@ -1,0 +1,36 @@
+# Certificate files (sensitive!)
+certs/*.pfx
+certs/*.cer
+certs/*.key
+certs/*.pem
+
+# Configuration files with credentials
+config.json
+config.*.json
+*.secret.json
+
+# Output and logs
+output/
+logs/
+*.log
+
+# PowerShell
+*.ps1xml
+*.psd1
+*.psm1
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Temporary files
+temp/
+tmp/
+*.tmp
